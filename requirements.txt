@@ -1,0 +1,22 @@
+# Core (all notebooks)
+torch
+numpy
+scipy
+matplotlib
+scikit-learn
+sympy
+jupyterlab
+
+# Framework notebooks
+pysindy          # 12
+cvxpy            # 12 (constrained SINDy)
+deepxde          # 13
+nvidia-physicsnemo  # 14
+neuraloperator   # 14
+torch_geometric  # 15
+torchdiffeq      # 16
+botorch          # 16 (installs gpytorch)
+filterpy         # 16
+gplearn          # 17
+pysr             # 17 (downloads Julia on first import)
+

@@ -82,7 +82,7 @@ Notes:
 
 ## Run times (CPU)
 
-Most notebooks run in under 5 minutes. The longest, on a laptop CPU, are 06 and 07 (PINNs, about 4 minutes each), 08 (neural operators, about 9 minutes), 13, 14 and 15 (about 5–15 minutes each) 16 (about 11 minutes) and 20 (about 5 minutes). 02b and 07b take about 2–4 minutes each. 07b measures wall-clock times, so its numbers depend on your machine, but the ratios between methods should hold. Reduce the iteration counts in the training calls to go faster while learning.
+Most notebooks run in under 5 minutes. The longest, on a laptop CPU, are 06 and 07 (PINNs, about 4 minutes each), 08 (neural operators, about 9 minutes), 13, 14 and 15 (about 5–15 minutes each) 16 (about 11 minutes) and 20 (about 5 minutes). 02b and 07b take about 2 and 5 minutes respectively. 07b measures wall-clock times, so its numbers depend on your machine, but the ratios between methods should hold. Reduce the iteration counts in the training calls to go faster while learning.
 
 ## Repository layout
 
